@@ -1,0 +1,77 @@
+[
+  {
+    "group": "装个实用工具",
+    "repo": "CodexMove",
+    "summary": "Windows · 把本机 Codex 项目和会话一起带到新电脑"
+  },
+  {
+    "group": "装个实用工具",
+    "repo": "media-link-downloader",
+    "summary": "Electron · 管理公开媒体链接和下载队列"
+  },
+  {
+    "group": "装个实用工具",
+    "repo": "YueChu-skill",
+    "summary": "Agent Skills · 用不同视角推演选择和复盘"
+  },
+  {
+    "group": "试试 AI 应用",
+    "repo": "smart-batch-homework-treasure",
+    "summary": "Python · 从 OCR 识别到作业批改和练习"
+  },
+  {
+    "group": "试试 AI 应用",
+    "repo": "super_agent",
+    "summary": "Java · 体验 Spring AI 对话与日程助手"
+  },
+  {
+    "group": "试试 AI 应用",
+    "repo": "yolo_app",
+    "summary": "Flutter · 在手机上切换目标检测模型"
+  },
+  {
+    "group": "试试 AI 应用",
+    "repo": "yolo_flutter_app_dev",
+    "summary": "Flutter · 研究检测插件和钻头刀齿采集示例"
+  },
+  {
+    "group": "跟着源码学开发",
+    "repo": "Fish-Commerce",
+    "summary": "Spring Cloud · 电商微服务与智能客服"
+  },
+  {
+    "group": "跟着源码学开发",
+    "repo": "reggie",
+    "summary": "Java · 点餐、购物车和订单流程"
+  },
+  {
+    "group": "跟着源码学开发",
+    "repo": "article-system",
+    "summary": "Vue · 文章发布、搜索与用户关注"
+  },
+  {
+    "group": "跟着源码学开发",
+    "repo": "Visualized_News_System",
+    "summary": "Python · 新闻聚合、词云和来源统计"
+  },
+  {
+    "group": "跟着源码学开发",
+    "repo": "algorithm_exper2",
+    "summary": "Java · 对比查找算法及边界条件"
+  },
+  {
+    "group": "看看互动作品",
+    "repo": "gehe-yousheng",
+    "summary": "网页 · 在浏览器中离线体验七章剧情"
+  },
+  {
+    "group": "看看互动作品",
+    "repo": "afishing-big-home",
+    "summary": "网页 · 个人主页与游戏目录"
+  },
+  {
+    "group": "看看互动作品",
+    "repo": "clumsy-bird",
+    "summary": "Fork · 浏览 MelonJS 项目的本地扩展"
+  }
+]
