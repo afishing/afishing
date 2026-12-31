@@ -28,12 +28,21 @@
 <div align="center">❓ 如有任何疑问和想法，欢迎在博客或者 Git 留言交流 ❓</div>  
 <br/>  
 
-<!-- 贪吃蛇动图（使用 gif 版本，确保动画播放） -->
+## 项目精选
+
+| 项目 | 可以做什么 |
+| --- | --- |
+| [CodexMove](https://github.com/afishing/CodexMove) | 在两台 Windows 电脑之间迁移 Codex 项目和本地会话，导入前检查冲突并备份。 |
+| [隔河有声](https://github.com/afishing/gehe-yousheng) | 下载单文件，在浏览器里离线体验七章第一人称故事。 |
+| [Fish-Commerce](https://github.com/afishing/Fish-Commerce) | 了解 Spring Cloud 电商系统如何接入智能客服。 |
+| [YOLO 目标检测](https://github.com/afishing/yolo_app) | 在手机上切换模型，实时查看检测结果和帧率。 |
+
+<!-- 贡献图由本仓库的 snake.yml 生成到 output 分支 -->
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/afishing/afishing/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/afishing/afishing/output/github-contribution-grid-snake.svg">
+  <img alt="afishing 的 GitHub 贡献记录" src="https://raw.githubusercontent.com/afishing/afishing/output/github-contribution-grid-snake.svg">
 </picture>
 </div>
 <br/>  
@@ -71,8 +80,9 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=afishing&theme=xcode&bg_color=FF000000&hide_border=true" />
         <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=afishing&theme=xcode&bg_color=FF000000&color=000000&hide_border=true" />
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=afishing&theme=xcode&bg_color=FF000000&hide_border=true" />
+        <img alt="afishing 的近期贡献趋势" src="https://github-readme-activity-graph.vercel.app/graph?username=afishing&theme=xcode&bg_color=FF000000&hide_border=true" />
       </picture>
+    </td>
   </tr>
 </table>
 
