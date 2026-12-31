@@ -37,6 +37,51 @@
 | [Fish-Commerce](https://github.com/afishing/Fish-Commerce) | 了解 Spring Cloud 电商系统如何接入智能客服。 |
 | [YOLO 目标检测](https://github.com/afishing/yolo_app) | 在手机上切换模型，实时查看检测结果和帧率。 |
 
+## 按用途找项目
+
+展开一个方向，直接进入项目。想按技术栈查找，可以在本仓库下载后运行 `node projects.mjs Flutter` 或 `node projects.mjs Java 查找`。不加关键词会列出全部项目，`--markdown` 可从[项目索引](projects.json)重新生成下方导航。
+
+<!-- projects:start -->
+<details>
+<summary>装个实用工具（3）</summary>
+
+- [CodexMove](https://github.com/afishing/CodexMove) · Windows · 把本机 Codex 项目和会话一起带到新电脑
+- [media-link-downloader](https://github.com/afishing/media-link-downloader) · Electron · 管理公开媒体链接和下载队列
+- [YueChu-skill](https://github.com/afishing/YueChu-skill) · Agent Skills · 用不同视角推演选择和复盘
+
+</details>
+
+<details>
+<summary>试试 AI 应用（4）</summary>
+
+- [smart-batch-homework-treasure](https://github.com/afishing/smart-batch-homework-treasure) · Python · 从 OCR 识别到作业批改和练习
+- [super_agent](https://github.com/afishing/super_agent) · Java · 体验 Spring AI 对话与日程助手
+- [yolo_app](https://github.com/afishing/yolo_app) · Flutter · 在手机上切换目标检测模型
+- [yolo_flutter_app_dev](https://github.com/afishing/yolo_flutter_app_dev) · Flutter · 研究检测插件和钻头刀齿采集示例
+
+</details>
+
+<details>
+<summary>跟着源码学开发（5）</summary>
+
+- [Fish-Commerce](https://github.com/afishing/Fish-Commerce) · Spring Cloud · 电商微服务与智能客服
+- [reggie](https://github.com/afishing/reggie) · Java · 点餐、购物车和订单流程
+- [article-system](https://github.com/afishing/article-system) · Vue · 文章发布、搜索与用户关注
+- [Visualized_News_System](https://github.com/afishing/Visualized_News_System) · Python · 新闻聚合、词云和来源统计
+- [algorithm_exper2](https://github.com/afishing/algorithm_exper2) · Java · 对比查找算法及边界条件
+
+</details>
+
+<details>
+<summary>看看互动作品（3）</summary>
+
+- [gehe-yousheng](https://github.com/afishing/gehe-yousheng) · 网页 · 在浏览器中离线体验七章剧情
+- [afishing-big-home](https://github.com/afishing/afishing-big-home) · 网页 · 个人主页与游戏目录
+- [clumsy-bird](https://github.com/afishing/clumsy-bird) · Fork · 浏览 MelonJS 项目的本地扩展
+
+</details>
+<!-- projects:end -->
+
 <!-- 贡献图由本仓库的 snake.yml 生成到 output 分支 -->
 <div align="center">
   <picture>
